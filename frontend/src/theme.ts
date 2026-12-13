@@ -1,0 +1,30 @@
+export const colors = {
+  navy: '#101828',
+  navyBlue: '#312E81',
+  blue: '#4338CA',
+  blueHover: '#352AAE',
+  background: '#F5F7FC',
+  card: '#FFFFFF',
+  text: '#172033',
+  muted: '#758096',
+  faint: '#A5AEC0',
+  border: '#E7EBF3',
+  blueTint: '#F0EFFF',
+  blueTintStrong: '#E3E0FF',
+  success: '#208768',
+  successTint: '#E8F6F0',
+  warning: '#B97920',
+  warningTint: '#FFF5E5',
+  danger: '#C45C62',
+  dangerTint: '#FCEEEF',
+  purple: '#6554D9',
+  purpleTint: '#F1EEFF',
+  teal: '#268E9B',
+  tealTint: '#E9F7F8',
+  accent: '#F59E0B',
+  olive: '#8A9E6B',
+  white: '#FFFFFF',
+};
+
+export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 28, xxxl: 36 } as const;
+export const radius = { sm: 10, md: 14, lg: 18, xl: 24, pill: 999 } as const;
